@@ -34,6 +34,7 @@ The results are automatically stored in Google Sheets and delivered to the user 
 ## System Architecture
 
 The system follows an automated workflow integrating user input, AI intelligence, database retrieval, structured data processing and output delivery.
+[View System Architecture Diagram (PDF)](screenshots/architecture-diagram.pdf)
 
 ## How It Works
 
@@ -44,6 +45,7 @@ The system follows an automated workflow integrating user input, AI intelligence
 5. Iterator and Text Aggregator process and format individual recommendations.
 6. Google Sheets stores the final results.
 7. Gmail delivers personalised recommendations to the user.
+   ![Make.com Workflow](screenshots/make-workflow.png)
 
 ## Sample Results
 
@@ -55,6 +57,10 @@ For a reading request involving age-gap romance, the agent recommended:
 **Best Overall Match:** The Homemaker
 
 The agent explained each recommendation and acknowledged differences between the requested emotional intensity and the available books rather than forcing unsuitable matches.
+
+![Sample AI Recommendation Output](screenshots/form-response-2.png)
+
+[View All Project Screenshots](screenshots/)
 
 ## Skills Demonstrated
 
